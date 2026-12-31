@@ -17,9 +17,7 @@ public class QuizService {
     QuizDao quizDao;
     @Autowired
     QuestionDao questionDao;
-
     public ResponseEntity<String> createQuiz(String category, int numQ, String title) {
-
         List<Question> questions = questionDao.findRandomQuestionByCategory(category, numQ);
 
         Quiz quiz = new Quiz();
